@@ -15,7 +15,7 @@ Each task has a priority indicator to help plan work efficiently.
 ## ✅ To-Do List
 
 ### 🔥 High Priority
-- [ ] 1️⃣ Add saving to **Local Storage**
+- [X] 1️⃣ Add saving to **Local Storage**
 - [X] 2️⃣ Add **filter system** (by time, category, completed, not completed)
 - [ ] 3️⃣ Add ability to **create custom categories**
 - [ ] 7️⃣ Add **deadline validation** (no past dates) and improve validation logic
