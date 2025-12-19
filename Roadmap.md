@@ -19,7 +19,7 @@ Each task has a priority indicator to help plan work efficiently.
 - [X] 2️⃣ Add **filter system** (by time, category, completed, not completed)
 - [ ] 3️⃣ Add ability to **create custom categories**
 - [ ] 7️⃣ Add **deadline validation** (no past dates) and improve validation logic
-- [ ] 8️⃣ Add **Drag and Drop** support
+- [X] 8️⃣ Add **Drag and Drop** support
 - [ ] 12️⃣ Transform into a **Kanban board system**
 - [ ] 14️⃣ Add **Authentication & Role-based Access** + real-time collaboration
 - [ ] 18️⃣ Create a **real Backend system** + deploy it
